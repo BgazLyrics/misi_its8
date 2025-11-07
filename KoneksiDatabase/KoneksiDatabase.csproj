@@ -184,6 +184,18 @@
     <Compile Include="FormLaporan.Designer.cs">
       <DependentUpon>FormLaporan.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLogin.Designer.cs">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMenuUtama.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMenuUtama.Designer.cs">
+      <DependentUpon>FormMenuUtama.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormProdukDetail.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -202,6 +214,7 @@
     <Compile Include="FormTransaksiPenjualan.Designer.cs">
       <DependentUpon>FormTransaksiPenjualan.cs</DependentUpon>
     </Compile>
+    <Compile Include="GlobalVariable.cs" />
     <Compile Include="Koneksi.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -213,6 +226,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormLaporan.resx">
       <DependentUpon>FormLaporan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLogin.resx">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMenuUtama.resx">
+      <DependentUpon>FormMenuUtama.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormProdukDetail.resx">
       <DependentUpon>FormProdukDetail.cs</DependentUpon>

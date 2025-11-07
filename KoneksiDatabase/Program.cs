@@ -16,7 +16,7 @@ namespace KoneksiDatabase
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new FormLaporan());
+            Application.Run(new FormLogin());
         }
     }
 }
